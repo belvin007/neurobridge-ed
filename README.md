@@ -183,7 +183,11 @@ neurobridge-ed/
 
 BIS 697X group project, Central Michigan University.
 
-- **Belvin Benny** · MSIS (Business Data Analytics), CMU
+| Member | Contribution |
+| --- | --- |
+| **Christel Bervel** | Project idea and documentation lead |
+| **Brave Madeya** | Dify workflow build |
+| **Belvin Benny** ([@belvin007](https://github.com/belvin007)) | Knowledge base: sourcing, curating and trimming evidence-based references (AFIRM, NCAEP, UDL) |
 
 ---
 
