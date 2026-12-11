@@ -185,9 +185,9 @@ BIS 697X group project, Central Michigan University.
 
 | Member | Contribution |
 | --- | --- |
-| **Christel Bervel** | Project idea and documentation lead |
+| **Christel Bervel** | Project idea and documentation |
 | **Brave Madeya** | Dify workflow build |
-| **Belvin Benny** ([@belvin007](https://github.com/belvin007)) | Knowledge base: sourcing, curating and trimming evidence-based references (AFIRM, NCAEP, UDL) |
+| **Belvin Benny** ([@belvin007](https://github.com/belvin007)) | System design: knowledge base architecture, strategy and output guidelines, and curation of evidence-based sources (AFIRM, NCAEP, UDL) |
 
 ---
 
